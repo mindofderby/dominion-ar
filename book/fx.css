@@ -34,9 +34,9 @@ html.cur input,html.cur textarea{cursor:text}
 html.cur.out #cur,html.cur.out #cur2{opacity:0}
 
 /* the book opens */
-.opn{position:relative;height:520vh;padding:0}
-.opn .stg{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;perspective:2200px;perspective-origin:50% 50%;--W:min(36vw,62vh);--T:calc(var(--W)*.022);contain:layout paint}
-.opn .glo{position:absolute;inset:0;background:radial-gradient(42% 38% at 50% 52%,rgba(var(--sc,230,42,63),.38),rgba(var(--sc,230,42,63),.08) 45%,transparent 70%);opacity:var(--go,0);pointer-events:none}
+.opn{position:relative;width:100%;aspect-ratio:1/.86;padding:0}
+.opn .stg{position:absolute;inset:0;perspective:calc(var(--W,240px)*4.4);perspective-origin:50% 50%;--T:calc(var(--W,240px)*.022)}
+.opn .glo{position:absolute;inset:-18%;background:radial-gradient(42% 38% at 50% 52%,rgba(var(--sc,230,42,63),.38),rgba(var(--sc,230,42,63),.08) 45%,transparent 70%);opacity:var(--go,0);pointer-events:none}
 .opn .cmr{position:absolute;inset:0;z-index:1;transform-style:preserve-3d}
 .opn .bk{position:absolute;left:50%;top:50%;width:calc(var(--W)*2);height:var(--W);margin:calc(var(--W)*-.5) 0 0 calc(var(--W)*-1);transform-style:preserve-3d;will-change:transform}
 .opn .shd{position:absolute;left:50%;top:50%;width:calc(var(--W)*2.3);height:calc(var(--W)*.5);margin:calc(var(--W)*.42) 0 0 calc(var(--W)*-1.15);background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.95),transparent 70%);filter:blur(18px);transform:translateX(var(--sx,0)) scaleX(var(--ss,.55));opacity:var(--so,.8)}
@@ -63,24 +63,17 @@ html.cur.out #cur,html.cur.out #cur2{opacity:0}
 .opn .hi{position:absolute;top:0;width:var(--W);height:100%;overflow:hidden;opacity:0;transition:opacity .35s ease;transform:translateZ(2.4px);pointer-events:none;background:#060606}
 .opn .hiL{left:0}.opn .hiR{left:var(--W)}
 .opn .hi.on{opacity:1}
-.opn .cap{position:absolute;z-index:5;left:0;right:0;text-align:center;pointer-events:none;opacity:0;translate:0 30px;padding:0 20px}
-.opn .cap h2{font-size:clamp(28px,3.6vw,56px);filter:drop-shadow(0 8px 28px rgba(0,0,0,.9))}
-.opn .c1{top:5vh}
-.opn .c2{bottom:7vh}
-.opn .cue{position:absolute;z-index:5;left:50%;bottom:4vh;translate:-50% 0;width:1px;height:56px;background:linear-gradient(#fff,transparent);opacity:var(--cu,1);animation:cue 2.2s ease-in-out infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:0 0}45%{transform:scaleY(1);transform-origin:0 0}55%{transform:scaleY(1);transform-origin:0 100%}100%{transform:scaleY(0);transform-origin:0 100%}}
-.opn .nav{position:absolute;z-index:7;left:50%;bottom:6vh;transform:translateX(-50%);display:flex;gap:16px;align-items:center;opacity:var(--nv,0);pointer-events:none}
+.opn .nav{position:absolute;z-index:7;left:calc(50% - var(--W)*.2);bottom:1%;transform:translateX(-50%);display:flex;gap:16px;align-items:center;opacity:var(--nv,0);pointer-events:none}
 .opn .nav.live{pointer-events:auto}
-.opn .nav button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .3s,border-color .3s,transform .3s cubic-bezier(.16,1,.3,1),opacity .3s}
+.opn .nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .3s,border-color .3s,transform .3s cubic-bezier(.16,1,.3,1),opacity .3s}
 .opn .nav button:hover{background:rgba(var(--sc,230,42,63),.35);border-color:rgb(var(--sc,230,42,63));transform:scale(1.08)}
 .opn .nav button:active{transform:scale(.94)}
 .opn .nav button:disabled{opacity:.25;pointer-events:none}
-.opn .nav .nm{min-width:160px;text-align:center;font-size:clamp(18px,2vw,26px);letter-spacing:.06em;font-family:Cinzel,serif;font-weight:900}
+.opn .nav .nm{min-width:120px;text-align:center;font-size:clamp(18px,2vw,26px);letter-spacing:.06em;font-family:Cinzel,serif;font-weight:900}
 /* the phone: a real recording of the AR realm */
-.opn .phn{position:absolute;left:0;top:0;z-index:3;opacity:0;will-change:transform;border-radius:13% / 6%;padding:1.1%;background:linear-gradient(135deg,#f4f5f7 0%,#8b9099 18%,#e9ebee 38%,#5d636b 58%,#d9dde2 78%,#7b818a 100%);box-shadow:0 30px 80px rgba(0,0,0,.75),0 0 90px rgba(var(--sc,230,42,63),.35)}
-.opn .phn .scr{position:relative;width:100%;height:100%;border-radius:12% / 5.6%;overflow:hidden;background:#000;border:3px solid #000;box-sizing:border-box}
+.opn .phn{position:absolute;left:0;top:0;z-index:3;opacity:0;will-change:transform;border-radius:15% / 7%;padding:2px;background:linear-gradient(145deg,#6b7078,#1b1c1f 30%,#0b0b0d 70%,#4a4e55);box-shadow:0 24px 60px rgba(0,0,0,.8),0 0 60px rgba(var(--sc,230,42,63),.22)}
+.opn .phn .scr{position:relative;width:100%;height:100%;border-radius:14.4% / 6.7%;overflow:hidden;background:#000;border:4px solid #000;box-sizing:border-box}
 .opn .phn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
-.opn .phn i{position:absolute;width:1.4%;min-width:3px;background:linear-gradient(90deg,#5d636b,#e9ebee 40%,#7b818a);border-radius:2px}
-.opn .phn .b1{left:-1%;top:18%;height:6%}.opn .phn .b2{left:-1%;top:26%;height:6%}.opn .phn .b3{right:-1%;top:21%;height:10%;background:linear-gradient(270deg,#5d636b,#e9ebee 40%,#7b818a)}
-@media (max-width:760px),(max-aspect-ratio:17/20){.opn{height:480vh}.opn .stg{--W:62vw;perspective:1300px}.opn .nav{bottom:12vh;gap:10px}.opn .nav button{width:46px;height:46px}.opn .nav .nm{min-width:120px}.opn .c2{bottom:auto;top:5vh}}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}html.js .hero .strips .s,html.js .hero .in>*{opacity:1;translate:none}#ld{display:none}.opn .cue{display:none}}
+.opn .phn i{position:absolute;width:2px;background:#3a3d43;border-radius:1px}
+.opn .phn .b1{left:-2px;top:18%;height:6%}.opn .phn .b2{left:-2px;top:26%;height:6%}.opn .phn .b3{right:-2px;top:21%;height:10%}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}html.js .hero .strips .s,html.js .hero .in>*{opacity:1;translate:none}#ld{display:none}}
