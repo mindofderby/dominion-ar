@@ -111,7 +111,7 @@ h2{margin:0;font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:.02em
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .split img{width:100%;height:auto;display:block}
 .split p{font-size:17px;line-height:27px;margin:18px 0 26px}
-.get{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.get{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}.eds{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:640px;margin-top:14px;text-align:left}.ed{padding:1.5px;background:rgba(142,148,157,.55);clip-path:var(--ch10)}.ed>div{background:#000;clip-path:var(--ch10i1);padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;height:100%;box-sizing:border-box}.ed .en{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;letter-spacing:.18em;font-size:12px;color:#C9CDD3;text-transform:uppercase}.ed b{font-family:Cinzel,serif;font-weight:900;font-size:40px;line-height:1;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}.ed ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:21px;color:#D9DCE0}@media (max-width:560px){.eds{grid-template-columns:1fr}}
 .get p{max-width:600px;margin:0;font-size:17px;line-height:27px}
 footer{padding:56px 0 calc(40px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid #1a1b1e;display:flex;flex-direction:column;align-items:center;gap:14px;color:#8E949D;font-size:13px}
 footer img{width:54px}
@@ -204,6 +204,10 @@ footer img{width:54px}
 <section id="get"><div class="wrap get">
 <span class="eyebrow">First printing</span><h2 class="chrome">Join the Waitlist</h2>
 <p>The first printing of the book and the ten trading cards drops in January. Get on the list for first access.</p>
+<div class="eds">
+<div class="ed"><div><span class="en">Premium Edition</span><b>$100</b><ul><li>11 x 11 in layflat hardcover</li><li>Gloss cover, thick silk photo pages</li><li>Every spread opens flat, edge to edge</li><li>AR in every spread</li></ul></div></div>
+<div class="ed"><div><span class="en">Standard Edition</span><b>$30</b><ul><li>8.5 x 8.5 in hardcover</li><li>Matte cover, coated photo paper</li><li>Same twenty images, same ten realms</li><li>AR in every spread</li></ul></div></div>
+</div>
 <form id="wl" class="wl" novalidate>
 <label class="fld"><span>First name</span><div class="in"><input name="first" autocomplete="given-name" maxlength="60"></div></label>
 <label class="fld"><span>Email</span><div class="in"><input name="email" type="email" autocomplete="email" required maxlength="120"></div></label>
