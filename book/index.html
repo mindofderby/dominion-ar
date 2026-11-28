@@ -30,7 +30,7 @@ a{color:inherit}
 .fld{display:flex;flex-direction:column;gap:8px}.fld>span,.pick legend{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;letter-spacing:.24em;font-size:12px;color:#8E949D;text-transform:uppercase}
 .fld .in{padding:1.5px;background:rgba(142,148,157,.55);clip-path:var(--ch10)}.fld .in:focus-within{background:#fff}
 .fld input{width:100%;box-sizing:border-box;height:52px;border:0;outline:0;background:#000;color:#fff;font:600 17px Barlow,system-ui,sans-serif;padding:0 18px;clip-path:var(--ch10i1)}
-.pick{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pick legend{margin-bottom:8px;padding:0}
+.pick{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.pick legend{margin-bottom:8px;padding:0}
 .pick label{position:relative;padding:1.5px;background:rgba(142,148,157,.55);clip-path:var(--ch10);cursor:pointer}
 .pick input{position:absolute;opacity:0;pointer-events:none}.pick span{display:flex;align-items:center;justify-content:center;height:48px;background:#000;color:#D9DCE0;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;clip-path:var(--ch10i1)}
 .pick input:checked+span{background:url(../assets/plate-h.jpg) center/100% 100% no-repeat;color:#000}.pick label:has(input:checked){background:#fff}.pick input:focus-visible+span{outline:2px solid #fff;outline-offset:-4px}
@@ -111,7 +111,7 @@ h2{margin:0;font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:.02em
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .split img{width:100%;height:auto;display:block}
 .split p{font-size:17px;line-height:27px;margin:18px 0 26px}
-.get{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}.eds{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:640px;margin-top:14px;text-align:left}.ed{padding:1.5px;background:rgba(142,148,157,.55);clip-path:var(--ch10)}.ed>div{background:#000;clip-path:var(--ch10i1);padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;height:100%;box-sizing:border-box}.ed .en{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;letter-spacing:.18em;font-size:12px;color:#C9CDD3;text-transform:uppercase}.ed b{font-family:Cinzel,serif;font-weight:900;font-size:40px;line-height:1;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}.ed ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:21px;color:#D9DCE0}@media (max-width:560px){.eds{grid-template-columns:1fr}}
+.get{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}.eds{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;width:100%;max-width:940px;margin-top:14px;text-align:left}.ed{padding:1.5px;background:rgba(142,148,157,.55);clip-path:var(--ch10)}.ed>div{background:#000;clip-path:var(--ch10i1);padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;height:100%;box-sizing:border-box}.ed .en{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;letter-spacing:.18em;font-size:12px;color:#C9CDD3;text-transform:uppercase}.ed b{font-family:Cinzel,serif;font-weight:900;font-size:40px;line-height:1;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}main p,main li,.lede,.sub span{text-wrap:balance}.ed ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:21px;color:#D9DCE0}@media (max-width:820px){.eds{grid-template-columns:1fr;max-width:420px}}
 .get p{max-width:600px;margin:0;font-size:17px;line-height:27px}
 footer{padding:56px 0 calc(40px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid #1a1b1e;display:flex;flex-direction:column;align-items:center;gap:14px;color:#8E949D;font-size:13px}
 footer img{width:54px}
@@ -205,14 +205,15 @@ footer img{width:54px}
 <span class="eyebrow">First printing</span><h2 class="chrome">Join the Waitlist</h2>
 <p>The first printing of the book and the ten trading cards drops in January. Get on the list for first access.</p>
 <div class="eds">
-<div class="ed"><div><span class="en">Premium Edition</span><b>$100</b><ul><li>11 x 11 in layflat hardcover</li><li>Gloss cover, thick silk photo pages</li><li>Every spread opens flat, edge to edge</li><li>AR in every spread</li></ul></div></div>
-<div class="ed"><div><span class="en">Standard Edition</span><b>$30</b><ul><li>8.5 x 8.5 in hardcover</li><li>Matte cover, coated photo paper</li><li>Same twenty images, same ten realms</li><li>AR in every spread</li></ul></div></div>
+<div class="ed"><div><span class="en">Premium Edition</span><b>$100</b><ul><li>11 x 11 in layflat hardcover</li><li>Gloss cover, thick silk pages</li><li>Opens flat, edge to edge</li><li>AR in every spread</li></ul></div></div>
+<div class="ed"><div><span class="en">Standard Edition</span><b>$30</b><ul><li>8.5 x 8.5 in hardcover</li><li>Matte cover, coated photo paper</li><li>Same 20 images, 10 realms</li><li>AR in every spread</li></ul></div></div>
+<div class="ed"><div><span class="en">Trading Cards</span><b>$35</b><ul><li>Ten cards, one per sovereign</li><li>2.5 x 3.5 in, smooth stock</li><li>Gloss custom sleeve box</li><li>Shrink-wrapped set</li></ul></div></div>
 </div>
 <form id="wl" class="wl" novalidate>
 <label class="fld"><span>First name</span><div class="in"><input name="first" autocomplete="given-name" maxlength="60"></div></label>
 <label class="fld"><span>Email</span><div class="in"><input name="email" type="email" autocomplete="email" required maxlength="120"></div></label>
 <fieldset class="pick"><legend>I want</legend>
-<label><input type="radio" name="want" value="The book" checked><span>The book</span></label><label><input type="radio" name="want" value="The trading cards"><span>The cards</span></label><label><input type="radio" name="want" value="Both"><span>Both</span></label></fieldset>
+<label><input type="radio" name="want" value="Premium Edition"><span>Premium book</span></label><label><input type="radio" name="want" value="Standard Edition" checked><span>Standard book</span></label><label><input type="radio" name="want" value="The trading cards"><span>The cards</span></label><label><input type="radio" name="want" value="Premium Edition + cards"><span>Premium + cards</span></label><label><input type="radio" name="want" value="Standard Edition + cards"><span>Standard + cards</span></label></fieldset>
 <label class="sub"><input type="checkbox" name="sub" checked><span>Email me when the book drops and when new MindOfDerby work goes live.</span></label>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="ctas"><button class="btn plate" type="submit">Join the Waitlist</button><a class="btn ghost" href="mailto:hello@mindofderby.com?subject=The%20Shattered%20Dominion%3A%20gallery%20show"><span>Galleries &amp; Press</span></a></div>
