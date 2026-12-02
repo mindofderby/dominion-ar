@@ -55,7 +55,28 @@ p{margin:0;max-width:470px;font-size:clamp(15px,1.45cqw,19px);line-height:1.5;fo
  .ctas{order:5;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:0 18px}
  .btn{height:48px;padding:0 8px;font-size:11.5px;letter-spacing:.08em;width:100%;box-sizing:border-box}.btn.g{padding:2px}.btn.g span{padding:0 12px;justify-content:center;width:100%;box-sizing:border-box}
 }
-.strips{display:flex!important}.strips .s{flex:1 1 0;min-width:0;transition:flex-grow .75s cubic-bezier(.22,1,.36,1),filter .5s}.strips .s.on{flex-grow:2}.strips.act .s:not(.on){filter:brightness(.72)}.strips .s div{background-size:cover!important;background-position-y:0!important;background-repeat:no-repeat}@media (prefers-reduced-motion:reduce){.strips .s{transition:none}}</style><!--protect--><style>img,video,picture,canvas{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style><script>(function(){function hit(t){if(!t||!t.closest)return false;if(t.closest('img,video,picture,canvas,svg'))return true;try{return getComputedStyle(t).backgroundImage!=='none'}catch(e){return false}}document.addEventListener('contextmenu',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('dragstart',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'))e.preventDefault()},true);})();</script></head><body>
+.strips{display:flex!important}.strips .s{flex:1 1 0;min-width:0;transition:flex-grow .75s cubic-bezier(.22,1,.36,1),filter .5s}.strips .s.on{flex-grow:2}.strips.act .s:not(.on){filter:brightness(.72)}.strips .s div{background-size:cover!important;background-position-y:0!important;background-repeat:no-repeat}@media (prefers-reduced-motion:reduce){.strips .s{transition:none}}</style><!--protect--><style>img,video,picture,canvas{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style><script>(function(){function hit(t){if(!t||!t.closest)return false;if(t.closest('img,video,picture,canvas,svg'))return true;try{return getComputedStyle(t).backgroundImage!=='none'}catch(e){return false}}document.addEventListener('contextmenu',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('dragstart',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'))e.preventDefault()},true);})();</script><!--ga4--><script async src="https://www.googletagmanager.com/gtag/js?id=G-356WRWF2YN"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
+(function(){
+  var p=location.pathname, m=p.match(/\/(\d{2})\/?$/), realm=m?m[1]:null;
+  var group=realm?'realm':(/\/book\//.test(p)?'book':(/\/feature\//.test(p)?'feature':'landing'));
+  gtag('config','G-356WRWF2YN',{linker:{domains:['mindofderby.com','www.mindofderby.com','mindofderby.github.io']},content_group:'dominion_'+group});
+  if(realm){gtag('event','realm_view',{realm:realm});
+    window.addEventListener('load',function(){gtag('event','realm_loaded',{realm:realm,load_ms:Math.round(performance.now())});});
+    window.addEventListener('error',function(ev){var t=ev.target;if(t&&t!==window&&t.tagName){gtag('event','realm_asset_error',{realm:realm,asset:String(t.src||t.href||'').split('/').pop().slice(0,60)});}},true);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a'):null; if(!a||!a.href)return;
+    var u; try{u=new URL(a.href,location.href);}catch(x){return;}
+    var txt=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,40);
+    if(/product-page\//.test(u.pathname)){gtag('event','preorder_click',{edition:u.pathname.split('product-page/')[1]||'',link_text:txt});}
+    else if(u.host===location.host){var r=u.pathname.match(/\/(\d{2})\/?$/);if(r)gtag('event','realm_open_click',{realm:r[1],from:group});}
+    else if(/mindofderby\.com$/.test(u.host)){gtag('event','site_click',{target:u.pathname,link_text:txt});}
+  },true);
+})();
+</script>
+</head><body>
 <div class="card">
  <div class="strips" aria-hidden="true"><div class="s" style="--c:#E62A3F"><div style="background-image:url(../assets/eyes/wide-01.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#F47934"><div style="background-image:url(../assets/eyes/wide-02.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#DF9E2B"><div style="background-image:url(../assets/eyes/wide-03.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#84D83E"><div style="background-image:url(../assets/eyes/wide-04.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#2DD0DB"><div style="background-image:url(../assets/eyes/wide-05.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#0568D8"><div style="background-image:url(../assets/eyes/wide-06.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#6A86AD"><div style="background-image:url(../assets/eyes/wide-07.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#8C2CD9"><div style="background-image:url(../assets/eyes/wide-08.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#D81B79"><div style="background-image:url(../assets/eyes/wide-09.webp?v=4);background-position-x:50%"></div></div><div class="s" style="--c:#E0E2E4"><div style="background-image:url(../assets/eyes/wide-10.webp?v=4);background-position-x:50%"></div></div></div>
  <div class="fade"></div>

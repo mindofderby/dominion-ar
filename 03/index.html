@@ -13,7 +13,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black"><style>html{background:#000}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800&family=Barlow+Semi+Condensed:wght@700&family=Cinzel:wght@900&display=swap">
 <link rel="stylesheet" href="app.css?v=94987989">
-<!--protect--><style>img,video,picture,canvas{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style><script>(function(){function hit(t){if(!t||!t.closest)return false;if(t.closest('img,video,picture,canvas,svg'))return true;try{return getComputedStyle(t).backgroundImage!=='none'}catch(e){return false}}document.addEventListener('contextmenu',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('dragstart',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'))e.preventDefault()},true);})();</script></head><body class="mode-fill">
+<!--protect--><style>img,video,picture,canvas{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style><script>(function(){function hit(t){if(!t||!t.closest)return false;if(t.closest('img,video,picture,canvas,svg'))return true;try{return getComputedStyle(t).backgroundImage!=='none'}catch(e){return false}}document.addEventListener('contextmenu',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('dragstart',function(e){if(hit(e.target))e.preventDefault()},true);document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'))e.preventDefault()},true);})();</script><!--ga4--><script async src="https://www.googletagmanager.com/gtag/js?id=G-356WRWF2YN"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
+(function(){
+  var p=location.pathname, m=p.match(/\/(\d{2})\/?$/), realm=m?m[1]:null;
+  var group=realm?'realm':(/\/book\//.test(p)?'book':(/\/feature\//.test(p)?'feature':'landing'));
+  gtag('config','G-356WRWF2YN',{linker:{domains:['mindofderby.com','www.mindofderby.com','mindofderby.github.io']},content_group:'dominion_'+group});
+  if(realm){gtag('event','realm_view',{realm:realm});
+    window.addEventListener('load',function(){gtag('event','realm_loaded',{realm:realm,load_ms:Math.round(performance.now())});});
+    window.addEventListener('error',function(ev){var t=ev.target;if(t&&t!==window&&t.tagName){gtag('event','realm_asset_error',{realm:realm,asset:String(t.src||t.href||'').split('/').pop().slice(0,60)});}},true);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a'):null; if(!a||!a.href)return;
+    var u; try{u=new URL(a.href,location.href);}catch(x){return;}
+    var txt=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,40);
+    if(/product-page\//.test(u.pathname)){gtag('event','preorder_click',{edition:u.pathname.split('product-page/')[1]||'',link_text:txt});}
+    else if(u.host===location.host){var r=u.pathname.match(/\/(\d{2})\/?$/);if(r)gtag('event','realm_open_click',{realm:r[1],from:group});}
+    else if(/mindofderby\.com$/.test(u.host)){gtag('event','site_click',{target:u.pathname,link_text:txt});}
+  },true);
+})();
+</script>
+</head><body class="mode-fill">
 <div id="stage"><div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #000000; font-family: 'Barlow', sans-serif">
   
   <div style="position: absolute; left: 0; top: 0; width: 390px; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 16%, rgba(0,0,0,0) 56%, rgba(0,0,0,0.82) 86%, rgba(0,0,0,0.9) 100%); pointer-events: none"></div>
@@ -125,7 +146,7 @@ function askGyro() {
   if (asked) return; asked = true;
   const D = window.DeviceOrientationEvent;
   if (D && typeof D.requestPermission === 'function') {
-    D.requestPermission().then(r => { if (r === 'granted') addEventListener('deviceorientation', onOri); }).catch(() => {});
+    D.requestPermission().then(r => { if (window.gtag) gtag('event','gyro_permission',{result:r}); if (r === 'granted') addEventListener('deviceorientation', onOri); }).catch(() => {});
   } else if (D) addEventListener('deviceorientation', onOri);
 }
 if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== 'function') askGyro();
