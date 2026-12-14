@@ -115,6 +115,7 @@ h2{margin:0;font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:.02em
 .get p{max-width:600px;margin:0;font-size:17px;line-height:27px}
 footer{padding:56px 0 calc(40px + env(safe-area-inset-bottom));text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;color:#8E949D;font-size:13px}
 footer img{width:54px}
+footer .featured a{color:#C9CDD3;letter-spacing:.08em;text-transform:uppercase;font-size:12px;text-decoration:none}footer .featured a:hover{color:#fff}
 .ring3d{position:relative;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);--w:clamp(120px,16vw,220px);--rad:calc(var(--w) * 1.9);height:calc(var(--w) * 2.15);margin-top:clamp(30px,5vw,64px);perspective:1700px;perspective-origin:50% 30%;overflow-x:clip;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
 .ring3d.drag{cursor:grabbing}
 .ring3d:after{content:"";position:absolute;left:15%;right:15%;bottom:0;height:22%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.09),transparent 70%);pointer-events:none}
@@ -268,7 +269,7 @@ var vis=false;if('IntersectionObserver' in window)new IntersectionObserver(funct
 setInterval(function(){if(vis&&!document.hidden)show((k+1)%n)},3400);
 })();
 </script>
-<footer><a href="https://www.mindofderby.com" target="_top"><img src="../assets/derby-logo.svg" alt="MindOfDerby"></a><span>Dedicated to all the badass women in the world.</span><span><a href="https://www.mindofderby.com">mindofderby.com</a> · hello@mindofderby.com</span></footer>
+<footer><a href="https://www.mindofderby.com" target="_top"><img src="../assets/derby-logo.svg" alt="MindOfDerby"></a><span class="featured"><a href="https://www.mindofderby.com/press" target="_top">As featured in BlenderNation</a></span><span>Dedicated to all the badass women in the world.</span><span><a href="https://www.mindofderby.com">mindofderby.com</a> · hello@mindofderby.com</span></footer>
 <script>
 (function(){var st=document.querySelector('.ring3d');if(!st)return;var ring=st.querySelector('.ring'),cards=[].slice.call(st.querySelectorAll('.c3')),imgs=cards.map(function(c){return c.querySelectorAll('img')});
 var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,BASE=rm?0:-9,a=0,w=BASE,hov=false,vis=true,run=true,drag=null,snap=null,idle=0,last=performance.now(),S=0.28;
